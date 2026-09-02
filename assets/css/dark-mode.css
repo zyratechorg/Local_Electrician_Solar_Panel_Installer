@@ -112,13 +112,16 @@
 }
 
 [data-theme="dark"] .form-control {
-  background: #0B172C;
+  background-color: #0B172C;
   border-color: #1E293B;
   color: #FFFFFF;
   color-scheme: dark;
 }
+[data-theme="dark"] select.form-control {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23F1F5F9' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+}
 [data-theme="dark"] .form-control:focus {
-  background: #0E1E38;
+  background-color: #0E1E38;
   border-color: var(--color-accent);
 }
 

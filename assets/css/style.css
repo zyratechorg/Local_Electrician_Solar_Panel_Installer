@@ -1271,6 +1271,10 @@ body:has(.hero-home1, .hero-home2, .page-hero) .site-header:not(.scrolled) .hamb
   margin-bottom: 0.75rem;
 }
 
+#services-overview .card-title {
+  min-height: 2.7em;
+}
+
 .card-text {
   display: block;
   width: 100%;
@@ -1771,6 +1775,18 @@ body:has(.hero-home1, .hero-home2, .page-hero) .site-header:not(.scrolled) .hamb
   transition: all var(--transition-fast);
 }
 
+select.form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.25rem center;
+  background-size: 16px 16px;
+  padding-right: 3rem;
+  cursor: pointer;
+}
+
 textarea.form-control {
   height: auto;
   min-height: 120px;
@@ -1789,6 +1805,7 @@ input[type="time"]::-webkit-calendar-picker-indicator,
 input[type="datetime-local"]::-webkit-calendar-picker-indicator {
   cursor: pointer;
   padding: 4px;
+  margin-right: 0.5rem;
   border-radius: var(--radius-sm);
   transition: opacity var(--transition-fast);
 }

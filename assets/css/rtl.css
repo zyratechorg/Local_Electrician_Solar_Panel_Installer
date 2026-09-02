@@ -62,3 +62,9 @@
 [dir="rtl"] .section-header {
   text-align: center;
 }
+
+[dir="rtl"] select.form-control {
+  background-position: left 1.25rem center;
+  padding-right: 1rem;
+  padding-left: 3rem;
+}
